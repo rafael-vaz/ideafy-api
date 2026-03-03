@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# TypeScript build output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# VSCode settings
+.vscode/
+
+# Mac/Linux/Windows system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Optional: Ignore coverage reports
+coverage/
+*.lcov
+
+# Optional: Ignore temporary files
+tmp/
+temp/
